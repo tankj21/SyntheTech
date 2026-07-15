@@ -1,0 +1,21 @@
+{
+  "type": "synthetech:resonance_separation",
+  "input": {
+    "item": "minecraft:raw_iron"
+  },
+  "required_signal": {
+    "waveform": "sine",
+    "frequency_hz": 440.0,
+    "amplitude": 1.0,
+    "phase_shift_radians": 0.0
+  },
+  "frequency_tolerance_hz": 5.0,
+  "main_output": {
+    "id": "minecraft:iron_ingot",
+    "count": 1
+  },
+  "secondary_output": {
+    "id": "minecraft:redstone",
+    "count": 1
+  }
+}
